@@ -195,6 +195,12 @@ object MapActions {
         assertEquals(expectedPrice, MapPage.completedPrice.text, "completed ride price")
     }
 
+    /** Taps Complete ride and waits for the completion screen's Back home control. */
+    fun clickCompleteRide() {
+        MapPage.completeRideButton.click()
+        MapPage.backHomeButton.waitFor()
+    }
+
     fun cancelRide() {
         MapPage.cancelRideButton.click()
         assertEquals("Ride cancelled", MapPage.statusMessage.text, "cancelled ride status")

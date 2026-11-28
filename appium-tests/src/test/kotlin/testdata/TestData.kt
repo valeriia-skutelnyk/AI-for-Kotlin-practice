@@ -65,6 +65,10 @@ object TestData {
     const val WHITESPACE_ONLY = "   "
 
     const val MINIVAN_RIDE_ID = 3
+    const val YELLOW_RIDE_ID = 1
+
+    // The first order created after a sandbox reset; seeded orders use ids 1-3.
+    const val FIRST_COMPLETED_ORDER_ID = 4
 
     // The full tariff catalog on the map. Prices in the tilde form ("~29.70 €") -
     // currency STRINGS, same warning as YELLOW_PRICE_ON_MAP.
